@@ -12,7 +12,7 @@ export default defineConfig({
       manifest: {
         name: 'Chess Timer',
         short_name: 'Chess Timer',
-        description: 'Orologio da scacchi con incremento, Bronstein, ritardo e tempi personalizzati.',
+        description: 'Chess Timer: timer per scacchi con incremento, Bronstein, ritardo e tempi personalizzati.',
         lang: 'it',
         display: 'fullscreen',
         display_override: ['fullscreen', 'standalone'],
