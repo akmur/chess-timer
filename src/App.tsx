@@ -4,6 +4,7 @@ import { ConfirmDialog } from './components/ConfirmDialog';
 import { PauseIcon, PlayIcon, ResetIcon, SettingsIcon, SoundOffIcon, SoundOnIcon } from './components/Icons';
 import { PlayerPanel } from './components/PlayerPanel';
 import { Settings } from './components/Settings';
+import { UpdatePrompt } from './components/UpdatePrompt';
 import { sounds, unlockAudio, vibrate } from './feedback';
 import { DEFAULT_OPTIONS, type Options } from './options';
 import { DEFAULT_TC } from './presets';
@@ -211,6 +212,8 @@ export default function App() {
           onClose={() => setShowSettings(false)}
         />
       )}
+
+      <UpdatePrompt hidden={running || showSettings || confirmReset} />
 
       {confirmReset && (
         <ConfirmDialog
