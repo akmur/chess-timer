@@ -88,7 +88,7 @@ export function Settings(props: Props) {
       <div className="sheet-body">
         {gameInProgress && <p className="note">Scegliere un tempo azzera la partita in corso.</p>}
 
-        <Section title="Tempi rapidi">
+        <Section title="Preset">
           {customPresets.length > 0 && (
             <>
               <h3>I miei</h3>

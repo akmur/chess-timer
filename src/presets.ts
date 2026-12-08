@@ -23,13 +23,18 @@ export const PRESET_GROUPS: PresetGroup[] = [
   },
   {
     title: 'Rapid',
-    items: [p('r10', 'Rapid', 10), p('r105', 'Rapid', 10, 5), p('r1510', 'Rapid', 15, 10), p('r2510', 'Rapid', 25, 10)],
+    items: [
+      p('r10', 'Rapid', 10),
+      p('r105', 'Rapid', 10, 5),
+      p('r1510', 'Rapid', 15, 10),
+      p('r2510', 'Rapid', 25, 10),
+      p('c30', 'Rapid', 30),
+      p('c3020', 'Rapid', 30, 20),
+    ],
   },
   {
     title: 'Classica',
     items: [
-      p('c30', 'Classica', 30),
-      p('c3020', 'Classica', 30, 20),
       p('c6030', 'Classica', 60, 30),
       { ...p('fide', 'FIDE', 90, 30), stage2: { afterMove: 40, addMs: min(30) } },
     ],
