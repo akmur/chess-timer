@@ -10,8 +10,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.ico', 'favicon.svg', 'apple-touch-icon-180x180.png'],
       manifest: {
-        name: 'Orologio da Scacchi',
-        short_name: 'Orologio',
+        name: 'Chess Timer',
+        short_name: 'Chess Timer',
         description: 'Orologio da scacchi con incremento, Bronstein, ritardo e tempi personalizzati.',
         lang: 'it',
         display: 'fullscreen',
